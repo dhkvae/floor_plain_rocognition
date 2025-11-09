@@ -1,0 +1,26 @@
+train: train/images
+val: valid/images
+test: test/images
+
+names: 
+  0: 2door
+  1: armchair
+  2: bed
+  3: door
+  4: door1
+  5: door2
+  6: sink1
+  7: sink2
+  8: sink3
+  9: sink4
+  10: sofa1
+  11: sofa2
+  12: stairs
+  13: table1
+  14: table2
+  15: table3
+  16: tub
+  17: wall
+  18: window
+  19: window1
+  20: window2

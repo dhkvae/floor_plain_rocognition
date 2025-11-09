@@ -1,0 +1,25 @@
+# 大型模型文件
+*.pt
+*.pth
+*.onnx
+*.bin
+*.ckpt
+
+# 模型权重目录
+weights/
+runs/
+train*/
+dinov3-main/dinov3_weights/
+**/weights/
+
+# 数据目录
+dataset*/
+pic_annotions/
+sino_pic/
+wall_legend/
+crop_legend/
+
+# 其他大型文件
+*.zip
+*.tar.gz
+*.7z
